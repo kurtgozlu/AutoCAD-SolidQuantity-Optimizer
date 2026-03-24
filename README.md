@@ -115,3 +115,11 @@ Aşağıda, mevcut altyapı tarafından üretilen CSV imalat çıktılarının b
 **--- GENEL PROFIL IHTIYACI (TUM PARCALAR TOPLAMI) ---**
 * Proje Toplam Kesim Metraji: 1760.00 cm (17.60 Metre)
 * Toplam: 3 adet 600 cm boyunda profile ihtiyac vardir. (Fire hesabi haric, salt metraj uzerinden)
+
+---
+### ☕ Support & Contact / Destek ve İletişim
+I am an Interior Architect with over 20 years of expertise in furniture manufacturing and site management. I share these tools to solve real-world engineering and design challenges.
+
+20 yılı aşkın mobilya imalatı ve şantiye yönetimi tecrübesine sahip bir iç mimarım. Teknik zorlukları aşmak adına geliştirdiğim bu çözümleri profesyonel toplulukla paylaşıyorum.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/kurtgozlu)
